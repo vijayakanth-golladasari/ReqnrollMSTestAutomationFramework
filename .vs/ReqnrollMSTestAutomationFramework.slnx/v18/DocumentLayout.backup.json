@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\source\\repos\\AutomationProject\\ReqnrollMSTestAutomationFramework\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3AFA516F-C943-817E-128C-3C159EA24437}|ReqnrollMSTestAutomationFramework.csproj|c:\\users\\dell\\source\\repos\\automationproject\\reqnrollmstestautomationframework\\stepdefinitions\\verifyflightbookingmodulestepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AFA516F-C943-817E-128C-3C159EA24437}|ReqnrollMSTestAutomationFramework.csproj|solutionrelative:stepdefinitions\\verifyflightbookingmodulestepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AFA516F-C943-817E-128C-3C159EA24437}|ReqnrollMSTestAutomationFramework.csproj|c:\\users\\dell\\source\\repos\\automationproject\\reqnrollmstestautomationframework\\stepdefinitions\\datadriventestingstepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AFA516F-C943-817E-128C-3C159EA24437}|ReqnrollMSTestAutomationFramework.csproj|solutionrelative:stepdefinitions\\datadriventestingstepdefinitions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AFA516F-C943-817E-128C-3C159EA24437}|ReqnrollMSTestAutomationFramework.csproj|c:\\users\\dell\\source\\repos\\automationproject\\reqnrollmstestautomationframework\\features\\datadriventesting.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3AFA516F-C943-817E-128C-3C159EA24437}|ReqnrollMSTestAutomationFramework.csproj|solutionrelative:features\\datadriventesting.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AFA516F-C943-817E-128C-3C159EA24437}|ReqnrollMSTestAutomationFramework.csproj|c:\\users\\dell\\source\\repos\\automationproject\\reqnrollmstestautomationframework\\support\\extentreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AFA516F-C943-817E-128C-3C159EA24437}|ReqnrollMSTestAutomationFramework.csproj|solutionrelative:support\\extentreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AFA516F-C943-817E-128C-3C159EA24437}|ReqnrollMSTestAutomationFramework.csproj|c:\\users\\dell\\source\\repos\\automationproject\\reqnrollmstestautomationframework\\hooks\\hooks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AFA516F-C943-817E-128C-3C159EA24437}|ReqnrollMSTestAutomationFramework.csproj|solutionrelative:hooks\\hooks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AFA516F-C943-817E-128C-3C159EA24437}|ReqnrollMSTestAutomationFramework.csproj|c:\\users\\dell\\source\\repos\\automationproject\\reqnrollmstestautomationframework\\reqnrollmstestautomationframework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3AFA516F-C943-817E-128C-3C159EA24437}|ReqnrollMSTestAutomationFramework.csproj|solutionrelative:reqnrollmstestautomationframework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 221,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VerifyFlightBookingModuleStepDefinitions.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\AutomationProject\\ReqnrollMSTestAutomationFramework\\StepDefinitions\\VerifyFlightBookingModuleStepDefinitions.cs",
+              "RelativeDocumentMoniker": "StepDefinitions\\VerifyFlightBookingModuleStepDefinitions.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\AutomationProject\\ReqnrollMSTestAutomationFramework\\StepDefinitions\\VerifyFlightBookingModuleStepDefinitions.cs",
+              "RelativeToolTip": "StepDefinitions\\VerifyFlightBookingModuleStepDefinitions.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAADIAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T05:15:53.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataDrivenTestingStepDefinitions.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\AutomationProject\\ReqnrollMSTestAutomationFramework\\StepDefinitions\\DataDrivenTestingStepDefinitions.cs",
+              "RelativeDocumentMoniker": "StepDefinitions\\DataDrivenTestingStepDefinitions.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\AutomationProject\\ReqnrollMSTestAutomationFramework\\StepDefinitions\\DataDrivenTestingStepDefinitions.cs",
+              "RelativeToolTip": "StepDefinitions\\DataDrivenTestingStepDefinitions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T05:15:36.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExtentReport.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\AutomationProject\\ReqnrollMSTestAutomationFramework\\Support\\ExtentReport.cs",
+              "RelativeDocumentMoniker": "Support\\ExtentReport.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\AutomationProject\\ReqnrollMSTestAutomationFramework\\Support\\ExtentReport.cs",
+              "RelativeToolTip": "Support\\ExtentReport.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAC4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T05:14:40.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataDrivenTesting.feature",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\AutomationProject\\ReqnrollMSTestAutomationFramework\\Features\\DataDrivenTesting.feature",
+              "RelativeDocumentMoniker": "Features\\DataDrivenTesting.feature",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\AutomationProject\\ReqnrollMSTestAutomationFramework\\Features\\DataDrivenTesting.feature",
+              "RelativeToolTip": "Features\\DataDrivenTesting.feature",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJXSURBVDhPdVNfSFNhFP/duznd5tRy5N2o1BwoCVJZD0FgulCIXiJqIyiCKIKeequnKGgQ\u002BBSBT770oNtDgv15CKKCGkRgD/WQZCqBcnfnarmcbtO72znfvddNqx/8zs537nd\u002B3znfdybhXxhXfJCwn7x24gb589AxjfOpvPhuwzCMrQIGMaFcInuDyAJOIqNE/EyMIZqaEBELFYG4Ukd2mHidl7WyC8VyCbIkC39NL3CYcROSNIyIqvNCFiETV4nX2Olu7MS78CS6Gzpxse0s3gxM0EmbZ92m0k9YviUQV5rI3iU6drqakFtfQat3D476D\u002BNkIIzVjTXqjvsTcBPv4WlQKNo9DhEbW7278br/MV5qb9H36jR\u002Bln4hmfmAH8WsuauCQ8iX99HvrN3CATaLqypG58bglBzQCkuCX3IzSBczYlMV\u002BHSRYwuISnSjjO/5BZFU0IviAyNU34ZYzy0MKsetiICXjS0wxybka8fD3hgGWo7BX9uMZtcOBOp2wUEVDSn9GOm9LzZbWGBjXm1C6aA7\u002Bko3LXfQacvrOSTDT/BgZhRdDSF0\u002BUI4k7wMj8MDtaBxBr2p0YKoljMriKRmyT7im/62Mg9fTT09tYyP2U94n5lC0K2I9qxkxhgns1M9SEGyz4gHecnPmS0ti0HyON34TU9rIQ3J6ENEm\u002BZFRYAxrvgpMkLeKSJP5nbwfyFC4/zcXG4XYCQCNdTJEeqRp/KCGRRIEa9QMle5ib8FbCQCgzSyL8hbJE7S1juIqmnxrQr/F4gH9lIVPeRNQdZVnFsy41sA/AGfbrS3fsL98AAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-18T04:49:56.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Hooks.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\AutomationProject\\ReqnrollMSTestAutomationFramework\\Hooks\\Hooks.cs",
+              "RelativeDocumentMoniker": "Hooks\\Hooks.cs",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\AutomationProject\\ReqnrollMSTestAutomationFramework\\Hooks\\Hooks.cs",
+              "RelativeToolTip": "Hooks\\Hooks.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAACkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T04:20:21.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReqnrollMSTestAutomationFramework.csproj",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\AutomationProject\\ReqnrollMSTestAutomationFramework\\ReqnrollMSTestAutomationFramework.csproj",
+              "RelativeDocumentMoniker": "ReqnrollMSTestAutomationFramework.csproj",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\AutomationProject\\ReqnrollMSTestAutomationFramework\\ReqnrollMSTestAutomationFramework.csproj",
+              "RelativeToolTip": "ReqnrollMSTestAutomationFramework.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwAMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-17T06:57:35.847Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 92,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
